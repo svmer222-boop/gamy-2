@@ -1,0 +1,53 @@
+h1 {
+    background-color: blue;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+p {
+    color: brown;
+    font-family: 'Courier New', Courier, monospace;
+    font-family: 'Courier New', Courier, monospace;
+
+    font-size: large 18px;
+    font-weight: 400;
+    font-style: italic;
+    line-height: normal;
+    letter-spacing: normal;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: normal;
+    word-spacing: 5px;
+    direction: ltr;
+    font-family: cairo;
+
+}
+
+a {
+    text-transform: uppercase;
+}
+
+q {
+    quotes: none;
+    white-space: inherit;
+}
+
+arabic-text {
+    direction: rtl;
+    text-align: right;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+p {
+    color: blue;
+    font-family: cairo;
+    font-size: xx-large;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: normal;
+    text-align: justify;
+    text-transform: capitalize;
+}
